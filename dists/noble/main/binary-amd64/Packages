@@ -1,0 +1,19 @@
+Package: speedready
+Version: 1.0.11
+Architecture: amd64
+Section: education
+Priority: optional
+Maintainer: cYoren <32225578+cYoren@users.noreply.github.com>
+Installed-Size: 208156
+Depends: python3 (>= 3.12), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-pangocairo-1.0
+Recommends: libnotify4
+Homepage: https://github.com/cYoren/speedready
+Description: pacer and RSVP reader for epub and text, built for language learners
+ Speedready paces an EPUB or text file so you keep reading, or flashes one
+ word at a time. While you read it looks words up by dictionary form, shows
+ a translation above the words you do not know yet, colours German noun
+ genders, and can read sentences aloud with an offline voice downloaded on
+ first use.
+Filename: pool/main/s/speedready/speedready_1.0.11_amd64.deb
+Size: 89291344
+SHA256: 10b577a90ec431214d8297237628667872994d559e9950d1f4ae8c3b358d7f2a
