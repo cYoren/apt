@@ -1,0 +1,18 @@
+Origin: cYoren
+Label: cYoren APT
+Suite: noble
+Codename: noble
+Date: Tue, 15 Dec 2026 22:31:27 GMT
+Architectures: amd64 arm64
+Components: main
+Description: Debian packages for cYoren's open-source apps
+MD5Sum:
+ 6929d2d1df4ca5b255a55cc391f86802      919 main/binary-amd64/Packages
+ 00848a10c2bed794d92e18a3cb7fa6fc      596 main/binary-amd64/Packages.gz
+ ca58f5456ba72e9214f855e3d6222202      919 main/binary-arm64/Packages
+ e0f85856a804ec6cd3c968b800cbabe6      597 main/binary-arm64/Packages.gz
+SHA256:
+ c8822f118cd209ef5b8bb099cf4cbc967764362190b182acc676a3c49bf60527      919 main/binary-amd64/Packages
+ ccc3a4ebd84e016b02de94852cc6d09008e62d3e2fee8a1f33f9a4798cb0a1ea      596 main/binary-amd64/Packages.gz
+ cf02e19fd64f6db54e11f58d2956dad04b0aee8600232e44d25944ebf17e9fa3      919 main/binary-arm64/Packages
+ 7ac04f3bcf6ba671eebac656b52d7bb2d473906fa7476574208cdce0ea8369b3      597 main/binary-arm64/Packages.gz
