@@ -5,7 +5,7 @@ Origin: cYoren
 Label: cYoren APT
 Suite: noble
 Codename: noble
-Date: Tue, 15 Dec 2026 22:31:27 GMT
+Date: Tue, 15 Dec 2026 22:32:31 GMT
 Architectures: amd64 arm64
 Components: main
 Description: Debian packages for cYoren's open-source apps
@@ -21,8 +21,8 @@ SHA256:
  7ac04f3bcf6ba671eebac656b52d7bb2d473906fa7476574208cdce0ea8369b3      597 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQui101w9l3SxzO8NhOXTTJrJezIgUCayG/wAAKCRBOXTTJrJez
-IlvUAQDwp4xOn4uwZbEOKMo+Mj+3xHS66JBnZ5t9J4aO+KL0DAD/RftmEdbY4aX/
-/WM2VNKkLIcyL+/5a3jRvu8KEZEs3QU=
-=a4qi
+iHUEARYKAB0WIQQui101w9l3SxzO8NhOXTTJrJezIgUCayG//wAKCRBOXTTJrJez
+IhEHAP4r/UA8CPJhIAD8mNdci/7FZ/5nbeh+G1VgLuujou4zcQEAkkt7bYgb8Ifw
+5rF1YAaHvLiwaxB6zALdxEBsA0nB5gs=
+=BBow
 -----END PGP SIGNATURE-----
