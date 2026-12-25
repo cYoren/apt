@@ -1,3 +1,10 @@
+<!--
+Status: current. Last verified: 2026-12-25 (docs cleanup classification).
+Owner: this README owns install instructions only. What is actually
+published (packages, suites, architectures, versions) is owned by dists/
+and pool/, and the signing key by key.asc. If they disagree with this file,
+they win. Docs index and write rules: AGENTS.md.
+-->
 # cYoren APT repository
 
 Debian packages for cYoren's open-source Linux apps. Currently: Speedready for
